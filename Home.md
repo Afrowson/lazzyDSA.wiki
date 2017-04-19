@@ -10,11 +10,17 @@
 ### Planned:
 
 1 Charakter Bestandsdaten anzeigen
+
  Eigenschaften anzeigen
+
  Charakter Fertigkeiten anzeigen
+
  Charakter Sprachen/Schriften anzeigen
+
  LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
+
  Fertigkeitsproben berechnen
+
  QS einer Probe berechnen
 
 
