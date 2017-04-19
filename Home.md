@@ -11,16 +11,16 @@
 
 1 Charakter Bestandsdaten anzeigen
 
- Eigenschaften anzeigen
+2 Eigenschaften anzeigen
 
- Charakter Fertigkeiten anzeigen
+3 Charakter Fertigkeiten anzeigen
 
- Charakter Sprachen/Schriften anzeigen
+4 Charakter Sprachen/Schriften anzeigen
 
- LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
+5 LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
 
- Fertigkeitsproben berechnen
+6 Fertigkeitsproben berechnen
 
- QS einer Probe berechnen
+7 QS einer Probe berechnen
 
 
