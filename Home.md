@@ -10,8 +10,8 @@
 ### Planned:
 
 1 Charakter Bestandsdaten anzeigen
-2 Eigenschaften anzeigen
-3 Charakter Fertigkeiten anzeigen
+2    Eigenschaften anzeigen
+3    Charakter Fertigkeiten anzeigen
 4 Charakter Sprachen/Schriften anzeigen
 5 LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
 6 Fertigkeitsproben berechnen
