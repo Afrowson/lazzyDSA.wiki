@@ -1,5 +1,8 @@
 ### Tasks:
 1. Character Einzelansicht.
+* Header + Skills Styling
+* Stammdaten anzeigen + Styling
+
 * Character Model
 * CharacterViewController
 * Character Skills Include
