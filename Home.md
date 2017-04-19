@@ -1,6 +1,6 @@
 ### ToDos:
-* Character Einzelansicht.
-+ Character Model
+1 Character Einzelansicht.
+* Character Model
 * CharacterViewController
 * Character Skills Include
 * Talente Migration
