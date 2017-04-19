@@ -7,20 +7,20 @@
 * CharacterTalente Migration
 * TalenteView Include
 
-### Planned:
+ ### Planned:
 
-1 Charakter Bestandsdaten anzeigen
+1. Charakter Bestandsdaten anzeigen
 
-2 Eigenschaften anzeigen
+1. Eigenschaften anzeigen
 
-3 Charakter Fertigkeiten anzeigen
+1. Charakter Fertigkeiten anzeigen
 
-4 Charakter Sprachen/Schriften anzeigen
+1. Charakter Sprachen/Schriften anzeigen
 
-5 LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
+1. LP/AP/KA/SE/ZH/AS/Ini/GS berechnen
 
-6 Fertigkeitsproben berechnen
+1. Fertigkeitsproben berechnen
 
-7 QS einer Probe berechnen
+1. QS einer Probe berechnen
 
 
