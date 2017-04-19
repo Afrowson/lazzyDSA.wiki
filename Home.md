@@ -1,5 +1,5 @@
 ### ToDos:
-1 Character Einzelansicht.
+1. Character Einzelansicht.
 * Character Model
 * CharacterViewController
 * Character Skills Include
