@@ -1,9 +1,7 @@
 ## Tasks:
 ### Character Einzelansicht.
-
-* Stammdaten Styling
-* Talente Migration
-* CharacterTalente Migration
+* Talents Routing
+* Talents View
 * TalenteView Include
 
 ## Planned:
