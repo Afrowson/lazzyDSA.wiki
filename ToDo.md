@@ -1,7 +1,7 @@
 ## Tasks:
 ### Character Einzelansicht.
 
-*Stamdaten erweitern
+* Stamdaten erweitern
 - Haare/ Augen
 - Geburtsort / Kultur
 - Sozilstatus / Titel
