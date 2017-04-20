@@ -1,9 +1,9 @@
 ## Tasks:
 ### Character Einzelansicht.
 *Stamdaten erweitern
-_Haare/ Augen_
-_Geburtsort / Kultur_
-_Sozilstatus / Titel_
+** Haare/ Augen
+** Geburtsort / Kultur
+** Sozilstatus / Titel
 * Stammdaten Styling
 * Talente Migration
 * CharacterTalente Migration
