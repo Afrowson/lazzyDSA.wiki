@@ -1,20 +1,16 @@
-### Tasks:
-1. Character Einzelansicht.
-* Header + Skills Styling
-* Stammdaten anzeigen + Styling
-
-* Character Model
-* CharacterViewController
-* Character Skills Include
+## Tasks:
+### Character Einzelansicht.
+*Stamdaten erweitern
+> Haare/ Augen
+> Geburtsort / Kultur
+> Sozilstatus / Titel
+* Stammdaten Styling
 * Talente Migration
 * CharacterTalente Migration
 * TalenteView Include
 
- ### Planned:
+## Planned:
 
-1. Charakter Bestandsdaten anzeigen
-
-1. Eigenschaften anzeigen
 
 1. Charakter Fertigkeiten anzeigen
 
@@ -26,3 +22,5 @@
 
 1. QS einer Probe berechnen
 
+Ideas: 
+Tagebuch/Background/Beschreibung
