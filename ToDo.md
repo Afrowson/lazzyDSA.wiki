@@ -1,8 +1,8 @@
 ## Tasks:
 ### Character Einzelansicht.
-*Talente Design überlegen.
+* Talente Design überlegen.
 
-*CharacterViewControler Talente in arrays abspeichern.alle in ein Array backen und an frontend schicken wegen Talentgruppen.
+* CharacterViewControler Talente in arrays abspeichern.alle in ein Array backen und an frontend schicken wegen Talentgruppen.
 
 * Talents View Stylen
 
