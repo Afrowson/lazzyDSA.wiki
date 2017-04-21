@@ -1,12 +1,13 @@
 ## Tasks:
 ### Character Einzelansicht.
-* Talents Routing
-* Talents View
-* TalenteView Include
+*Talente Design überlegen.
+
+*CharacterViewControler Talente in arrays abspeichern.alle in ein Array backen und an frontend schicken wegen Talentgruppen.
+
+* Talents View Stylen
+
 
 ## Planned:
-
-
 1. Charakter Fertigkeiten anzeigen
 
 1. Charakter Sprachen/Schriften anzeigen
